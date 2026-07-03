@@ -1,0 +1,40 @@
+{
+  "name": "scribe-changelog",
+  "version": "1.0.0",
+  "description": "Generate beautiful changelogs from your git commit history",
+  "type": "module",
+  "bin": {
+    "scribe": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "changelog",
+    "git",
+    "conventional-commits",
+    "release-notes",
+    "cli",
+    "devtools"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.0.9"
+  }
+}
