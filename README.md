@@ -30,6 +30,8 @@ Or run without installing:
 npx scribe-changelog preview
 ```
 
+> **npm publish:** login with `npm login`, then run `npm publish --access public` from the repo root.
+
 ## Usage
 
 ### Preview in terminal
